@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sudokiller — Privacy Policy</title>
+  <title>Sudokiller — Política de Privacidade</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -52,6 +52,15 @@
       border-top: 2px solid #1A1614;
       margin: 40px 0;
     }
+    .highlight {
+      background: #1A1614;
+      color: #F5EDDD;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .highlight a { color: #F4D06F; }
     .contact {
       background: #1A1614;
       color: #F5EDDD;
@@ -60,55 +69,132 @@
     }
     .contact p { margin-bottom: 6px; }
     .contact a { color: #F4D06F; }
+    .lang-toggle {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .lang-toggle a { color: #6E5F54; text-decoration: underline; }
   </style>
 </head>
 <body>
 
   <div class="wordmark">SUDO<span>&#x25CF;</span>KILLER</div>
+  <div class="lang-toggle"><a href="#en">Read in English ↓</a></div>
 
-  <h1>PRIVACY POLICY.</h1>
-  <p class="updated">Last updated: May 17, 2026</p>
+  <h1>POLÍTICA DE PRIVACIDADE.</h1>
+  <p class="updated">Última atualização: 14 de julho de 2026</p>
 
-  <p>Sudokiller ("the App") is a single-player mystery puzzle game developed by Luiz Siqueira. This policy explains what data the App collects, how it is used, and your rights.</p>
+  <p>Sudokiller ("o App") é um jogo de puzzle de mistério desenvolvido por Luiz Siqueira. Esta política explica quais dados o App coleta, como são usados e seus direitos.</p>
 
   <hr class="divider">
 
-  <h2>1. Data We Collect</h2>
-  <p>The App collects <strong>no personal data</strong>. Specifically:</p>
+  <h2>1. Dados Coletados</h2>
+  <p>O App em si <strong>não coleta dados pessoais</strong> diretamente. No entanto, ele utiliza serviços de terceiros que podem coletar determinadas informações para funcionar corretamente:</p>
   <ul>
-    <li>We do not collect your name, email address, or any identifier.</li>
-    <li>We do not use analytics, advertising SDKs, or tracking technologies.</li>
-    <li>We do not have a backend server or user accounts.</li>
+    <li><strong>Google AdMob</strong> — exibe anúncios no app. Pode coletar o Identificador de Publicidade do Android (GAID) e informações do dispositivo para veicular anúncios e prevenir fraudes. Você pode optar por anúncios não personalizados nas configurações do seu dispositivo Android em <em>Configurações → Google → Anúncios</em>.</li>
+    <li><strong>RevenueCat</strong> — gerencia compras dentro do app (ex.: remover anúncios). Processa identificadores de transação e histórico de compras para validar entitlements. Não armazena dados de pagamento — as transações são processadas pela Google Play.</li>
+  </ul>
+  <p>Não utilizamos ferramentas de analytics, rastreamento de comportamento ou coleta de dados de uso.</p>
+
+  <h2>2. Dados Armazenados no Dispositivo</h2>
+  <p>O App armazena os seguintes dados <strong>localmente no seu dispositivo</strong>, usando AsyncStorage (armazenamento local padrão do sistema):</p>
+  <ul>
+    <li>Idioma selecionado (Português ou Inglês)</li>
+    <li>Preferências de som e vibração</li>
+    <li>Registros de puzzles concluídos e pontuações</li>
+    <li>Status de compras (ex.: remoção de anúncios)</li>
+  </ul>
+  <p>Esses dados nunca saem do seu dispositivo e são apagados quando você desinstala o App.</p>
+
+  <h2>3. Permissões</h2>
+  <p>O App não solicita permissões especiais do dispositivo. Ele não acessa câmera, microfone, localização, contatos ou fotos.</p>
+
+  <h2>4. Publicidade e Como Desativar</h2>
+  <p>O App exibe anúncios por meio do Google AdMob. Por padrão, o AdMob pode exibir anúncios personalizados com base no Identificador de Publicidade do seu dispositivo.</p>
+  <div class="highlight">
+    Para desativar anúncios personalizados:<br>
+    <strong>Android:</strong> Configurações → Google → Anúncios → Cancelar anúncios com base em interesses<br><br>
+    Mais informações: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>
+  </div>
+  <p>Usuários que adquirem a remoção de anúncios não são expostos a nenhum anúncio do AdMob.</p>
+
+  <h2>5. Privacidade de Crianças</h2>
+  <p>O App não é direcionado a crianças menores de 13 anos. O Google AdMob aplica restrições adicionais sobre o tipo de anúncios exibidos com base na classificação etária do app.</p>
+
+  <h2>6. Serviços de Terceiros</h2>
+  <ul>
+    <li><strong>Google AdMob</strong> — <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a></li>
+    <li><strong>RevenueCat</strong> — <a href="https://www.revenuecat.com/privacy">Política de Privacidade da RevenueCat</a></li>
+    <li><strong>Expo / React Native</strong> — runtime local, sem coleta de dados</li>
   </ul>
 
-  <h2>2. Data Stored on Your Device</h2>
-  <p>The App stores the following data <strong>locally on your device only</strong>, using AsyncStorage (a standard on-device key-value store):</p>
+  <h2>7. Alterações nesta Política</h2>
+  <p>Se esta política for alterada, atualizaremos a data de "Última atualização" acima. O uso continuado do App após as alterações constitui aceitação da política atualizada.</p>
+
+  <h2>8. Seus Direitos</h2>
+  <p>Nenhum dado pessoal é coletado ou armazenado diretamente por nós. Para dados tratados pelo AdMob ou RevenueCat, consulte as políticas de privacidade desses serviços nos links acima. Você pode remover todos os dados locais a qualquer momento desinstalando o App.</p>
+
+  <div class="contact">
+    <p><strong>Contato</strong></p>
+    <p>Dúvidas sobre esta política? Entre em contato:<br>
+    <a href="mailto:luizfasiqueira@gmail.com">luizfasiqueira@gmail.com</a></p>
+  </div>
+
+  <hr class="divider" id="en">
+
+  <!-- ── ENGLISH VERSION ── -->
+  <h1>PRIVACY POLICY.</h1>
+  <p class="updated">Last updated: July 14, 2026</p>
+
+  <p>Sudokiller ("the App") is a mystery puzzle game developed by Luiz Siqueira. This policy explains what data the App collects, how it is used, and your rights.</p>
+
+  <h2>1. Data Collected</h2>
+  <p>The App itself does <strong>not collect personal data</strong> directly. However, it uses third-party services that may collect certain information to function properly:</p>
   <ul>
-    <li>Your selected language (Portuguese or English)</li>
-    <li>Your preferred theme (light or dark)</li>
+    <li><strong>Google AdMob</strong> — serves ads in the App. May collect the Android Advertising ID (GAID) and device information to serve ads and prevent fraud. You can opt out of personalized ads in your Android device settings under <em>Settings → Google → Ads</em>.</li>
+    <li><strong>RevenueCat</strong> — manages in-app purchases (e.g., remove ads). Processes transaction identifiers and purchase history to validate entitlements. Does not store payment data — transactions are processed by Google Play.</li>
+  </ul>
+  <p>We do not use analytics tools, behavioral tracking, or usage data collection.</p>
+
+  <h2>2. Data Stored on Your Device</h2>
+  <p>The App stores the following data <strong>locally on your device only</strong>, using AsyncStorage:</p>
+  <ul>
+    <li>Selected language (Portuguese or English)</li>
     <li>Sound and vibration preferences</li>
     <li>Puzzle completion records and scores</li>
+    <li>Purchase status (e.g., ads removed)</li>
   </ul>
   <p>This data never leaves your device and is deleted when you uninstall the App.</p>
 
   <h2>3. Permissions</h2>
-  <p>The App requests <strong>no special device permissions</strong>. It does not access your camera, microphone, location, contacts, or photos.</p>
+  <p>The App requests no special device permissions. It does not access your camera, microphone, location, contacts, or photos.</p>
 
-  <h2>4. Third-Party Services</h2>
-  <p>The App uses the following open-source libraries with no data collection:</p>
-  <ul>
-    <li>Expo (React Native framework) — local runtime only</li>
-    <li>Google Fonts (ArchivoBlack, Caveat, Inter) — fonts are bundled at build time, no runtime network requests</li>
-  </ul>
+  <h2>4. Advertising & Opt-Out</h2>
+  <p>The App displays ads through Google AdMob. By default, AdMob may show personalized ads based on your device's Advertising ID.</p>
+  <div class="highlight">
+    To opt out of personalized ads:<br>
+    <strong>Android:</strong> Settings → Google → Ads → Opt out of Ads Personalization<br><br>
+    More info: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>
+  </div>
+  <p>Users who purchase the ads removal feature are not shown any AdMob ads.</p>
 
   <h2>5. Children's Privacy</h2>
-  <p>The App is suitable for all ages. We do not knowingly collect any data from children or any other users.</p>
+  <p>The App is not directed at children under 13. Google AdMob applies additional restrictions on ad types based on the app's content rating.</p>
 
-  <h2>6. Changes to This Policy</h2>
+  <h2>6. Third-Party Services</h2>
+  <ul>
+    <li><strong>Google AdMob</strong> — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><strong>RevenueCat</strong> — <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
+    <li><strong>Expo / React Native</strong> — local runtime only, no data collection</li>
+  </ul>
+
+  <h2>7. Changes to This Policy</h2>
   <p>If this policy changes, we will update the "Last updated" date above. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
 
-  <h2>7. Your Rights</h2>
-  <p>Since no personal data is collected or stored outside your device, there is no data for us to access, correct, or delete on your behalf. You can remove all locally stored data at any time by uninstalling the App.</p>
+  <h2>8. Your Rights</h2>
+  <p>No personal data is collected or stored directly by us. For data processed by AdMob or RevenueCat, please refer to those services' privacy policies linked above. You can remove all locally stored data at any time by uninstalling the App.</p>
 
   <div class="contact">
     <p><strong>Contact</strong></p>
